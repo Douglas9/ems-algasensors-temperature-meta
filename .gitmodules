@@ -1,0 +1,9 @@
+[submodule "microservices/temperature-monitoring"]
+	path = microservices/temperature-monitoring
+	url = https://github.com/Douglas9/ems-algasensors-temperature-monitoring.git
+[submodule "microservices/temperature-menegent"]
+	path = microservices/temperature-menegent
+	url = https://github.com/Douglas9/ems-algasensors-temperature-menegent.git
+[submodule "microservices/temperature-processing"]
+	path = microservices/temperature-processing
+	url = https://github.com/Douglas9/ems-algasensors-temperature-processing.git
